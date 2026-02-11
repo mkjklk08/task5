@@ -15,7 +15,7 @@ function App() {
     async (isAppend = false) => {
       try {
         setLoading(true);
-        const res = await axios.get('http://localhost:3001/api/songs', { params });
+        const res = await axios.get('https://task5-7fh6.onrender.com/api/songs', { params });
         setSongs(prev => (isAppend ? [...prev, ...res.data] : res.data));
       } catch (e) {
         console.error('Ошибка сети');
